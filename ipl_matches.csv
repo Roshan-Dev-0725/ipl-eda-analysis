@@ -1,0 +1,501 @@
+season,team1,team2,winner,toss_winner,toss_decision,city,win_by_runs,win_by_wickets
+2021,Punjab Kings,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Mohali,24,0
+2017,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Kolkata,0,6
+2023,Punjab Kings,Delhi Capitals,Delhi Capitals,Punjab Kings,field,Kolkata,0,7
+2018,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,Mumbai,60,0
+2016,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Jaipur,35,0
+2015,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Jaipur,0,2
+2016,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Jaipur,53,0
+2022,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Mumbai,71,0
+2023,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi,41,0
+2021,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,Delhi Capitals,field,Kolkata,0,8
+2020,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Jaipur,14,0
+2021,Delhi Capitals,Punjab Kings,Delhi Capitals,Punjab Kings,field,Kolkata,96,0
+2018,Punjab Kings,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Kolkata,66,0
+2023,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Kolkata,89,0
+2021,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,Kolkata Knight Riders,field,Jaipur,0,6
+2022,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Hyderabad,0,8
+2023,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,Royal Challengers Bangalore,bat,Mumbai,0,8
+2015,Punjab Kings,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Bangalore,2,0
+2019,Mumbai Indians,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mohali,69,0
+2018,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,Punjab Kings,bat,Delhi,0,3
+2018,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Kolkata,33,0
+2022,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,Sunrisers Hyderabad,field,Chennai,0,3
+2021,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,Delhi,37,0
+2021,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Mohali,0,4
+2015,Mumbai Indians,Delhi Capitals,Delhi Capitals,Mumbai Indians,field,Delhi,0,2
+2016,Rajasthan Royals,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Kolkata,8,0
+2021,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Hyderabad,51,0
+2020,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,Sunrisers Hyderabad,field,Delhi,0,3
+2018,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Punjab Kings,field,Kolkata,0,9
+2019,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Delhi,32,0
+2021,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,Delhi Capitals,field,Mohali,0,2
+2020,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,Sunrisers Hyderabad,bat,Hyderabad,0,7
+2021,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,field,Delhi,0,4
+2015,Chennai Super Kings,Mumbai Indians,Mumbai Indians,Mumbai Indians,bat,Jaipur,0,6
+2017,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Punjab Kings,bat,Hyderabad,0,6
+2019,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Kolkata,0,3
+2021,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Bangalore,92,0
+2021,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,Chennai,1,0
+2016,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,Mohali,63,0
+2019,Rajasthan Royals,Mumbai Indians,Mumbai Indians,Rajasthan Royals,bat,Kolkata,0,5
+2015,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,Delhi Capitals,field,Mumbai,0,5
+2021,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Chennai,96,0
+2015,Mumbai Indians,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Bangalore,84,0
+2022,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Bangalore,65,0
+2015,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Bangalore,35,0
+2021,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Punjab Kings,bat,Kolkata,0,5
+2016,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Mumbai,24,0
+2017,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,Sunrisers Hyderabad,field,Delhi,0,1
+2021,Punjab Kings,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,Mumbai,86,0
+2017,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Jaipur,52,0
+2017,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Jaipur,16,0
+2023,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Jaipur,93,0
+2016,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Punjab Kings,field,Mohali,0,9
+2016,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,Mumbai,86,0
+2018,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Hyderabad,39,0
+2017,Kolkata Knight Riders,Punjab Kings,Punjab Kings,Punjab Kings,field,Mohali,0,9
+2021,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,Sunrisers Hyderabad,bat,Mumbai,0,6
+2019,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Delhi,75,0
+2019,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Jaipur,1,0
+2019,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Mohali,0,5
+2022,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai,0,4
+2020,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,Royal Challengers Bangalore,bat,Bangalore,0,6
+2016,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Mohali,33,0
+2020,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,Mumbai,77,0
+2015,Kolkata Knight Riders,Punjab Kings,Punjab Kings,Kolkata Knight Riders,field,Delhi,0,6
+2017,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mumbai,1,0
+2017,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Chennai,34,0
+2020,Punjab Kings,Delhi Capitals,Delhi Capitals,Punjab Kings,bat,Bangalore,0,9
+2015,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Kolkata,98,0
+2020,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,Mumbai Indians,field,Mohali,0,7
+2017,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Delhi,34,0
+2020,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mohali,95,0
+2020,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai,51,0
+2017,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Mumbai,12,0
+2016,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Jaipur,56,0
+2015,Rajasthan Royals,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Hyderabad,14,0
+2021,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Jaipur,18,0
+2020,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Chennai,44,0
+2023,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata,86,0
+2016,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,Delhi Capitals,field,Chennai,0,8
+2020,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,Royal Challengers Bangalore,field,Hyderabad,0,8
+2021,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,Kolkata Knight Riders,field,Kolkata,0,4
+2020,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Bangalore,45,0
+2019,Delhi Capitals,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Chennai,14,0
+2020,Chennai Super Kings,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Chennai,5,0
+2021,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai,9,0
+2022,Kolkata Knight Riders,Punjab Kings,Punjab Kings,Punjab Kings,bat,Mohali,0,9
+2016,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,Delhi Capitals,bat,Mumbai,0,5
+2017,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,bat,Chennai,0,9
+2016,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Mumbai,17,0
+2015,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Jaipur,51,0
+2022,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Mumbai,97,0
+2019,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Hyderabad,38,0
+2018,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,Rajasthan Royals,field,Jaipur,0,3
+2017,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,Hyderabad,6,0
+2022,Delhi Capitals,Mumbai Indians,Mumbai Indians,Mumbai Indians,bat,Mumbai,0,8
+2018,Mumbai Indians,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Mumbai,51,0
+2022,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,bat,Jaipur,0,9
+2015,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Delhi,26,0
+2023,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,Delhi Capitals,bat,Chennai,0,1
+2017,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,Chennai,28,0
+2016,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,bat,Delhi,0,8
+2015,Punjab Kings,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,bat,Delhi,0,8
+2017,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Hyderabad,0,6
+2017,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Hyderabad,0,2
+2015,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Mohali,87,0
+2022,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Mohali,88,0
+2022,Rajasthan Royals,Delhi Capitals,Delhi Capitals,Rajasthan Royals,bat,Chennai,0,7
+2021,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,field,Chennai,0,1
+2019,Delhi Capitals,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Hyderabad,0,9
+2016,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,Mumbai Indians,field,Mohali,0,7
+2015,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Hyderabad,4,0
+2016,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,Sunrisers Hyderabad,bat,Mumbai,0,5
+2023,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Bangalore,40,0
+2016,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,Hyderabad,46,0
+2016,Punjab Kings,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Bangalore,40,0
+2018,Punjab Kings,Delhi Capitals,Delhi Capitals,Delhi Capitals,field,Mumbai,0,4
+2018,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Chennai,66,0
+2019,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Bangalore,0,3
+2016,Mumbai Indians,Punjab Kings,Punjab Kings,Mumbai Indians,bat,Bangalore,0,1
+2015,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi,80,0
+2020,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,Sunrisers Hyderabad,field,Jaipur,0,7
+2015,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mohali,72,0
+2016,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,Chennai,17,0
+2022,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Jaipur,39,0
+2022,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,Royal Challengers Bangalore,field,Hyderabad,0,2
+2021,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Bangalore,0,7
+2018,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Jaipur,10,0
+2023,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Hyderabad,68,0
+2016,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mohali,68,0
+2019,Mumbai Indians,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Hyderabad,77,0
+2016,Chennai Super Kings,Delhi Capitals,Delhi Capitals,Chennai Super Kings,field,Hyderabad,0,2
+2023,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Mumbai,9,0
+2017,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mohali,0,3
+2017,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,Royal Challengers Bangalore,field,Bangalore,0,9
+2017,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai,88,0
+2020,Rajasthan Royals,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Delhi,0,1
+2016,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Bangalore,0,1
+2020,Delhi Capitals,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Mumbai,53,0
+2018,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Jaipur,23,0
+2019,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mohali,13,0
+2015,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Jaipur,0,9
+2016,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata,0,1
+2020,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Mohali,47,0
+2018,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Jaipur,32,0
+2017,Punjab Kings,Mumbai Indians,Mumbai Indians,Punjab Kings,bat,Mumbai,0,7
+2021,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Bangalore,0,3
+2015,Punjab Kings,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Bangalore,57,0
+2019,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,bat,Mumbai,0,9
+2022,Delhi Capitals,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Jaipur,27,0
+2016,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Hyderabad,0,9
+2021,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,Royal Challengers Bangalore,bat,Hyderabad,0,6
+2019,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Jaipur,0,6
+2023,Delhi Capitals,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Kolkata,46,0
+2020,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Mumbai,77,0
+2015,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Chennai,0,7
+2015,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,Kolkata Knight Riders,bat,Mohali,0,9
+2016,Delhi Capitals,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mohali,4,0
+2020,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,bat,Hyderabad,0,7
+2023,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Delhi,55,0
+2017,Punjab Kings,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Bangalore,0,3
+2017,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Mohali,20,0
+2019,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,Chennai,98,0
+2018,Mumbai Indians,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Delhi,12,0
+2017,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai,0,2
+2021,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,field,Mohali,0,7
+2023,Rajasthan Royals,Punjab Kings,Punjab Kings,Punjab Kings,field,Delhi,0,1
+2022,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Chennai,0,9
+2015,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Bangalore,0,5
+2019,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Kolkata,0,2
+2016,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Delhi,59,0
+2019,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,Sunrisers Hyderabad,bat,Chennai,0,9
+2016,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata,80,0
+2016,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Jaipur,86,0
+2016,Punjab Kings,Delhi Capitals,Delhi Capitals,Punjab Kings,field,Jaipur,0,8
+2015,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Mohali,69,0
+2023,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mohali,13,0
+2023,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Bangalore,0,6
+2016,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai,0,5
+2015,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Bangalore,44,0
+2020,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mohali,66,0
+2020,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Kolkata,0,7
+2020,Rajasthan Royals,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Jaipur,15,0
+2023,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Kolkata,52,0
+2017,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Bangalore,0,7
+2021,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Jaipur,0,6
+2015,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Punjab Kings,field,Mumbai,0,9
+2022,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mohali,19,0
+2018,Delhi Capitals,Punjab Kings,Punjab Kings,Delhi Capitals,field,Delhi,0,1
+2017,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Jaipur,32,0
+2023,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,Royal Challengers Bangalore,field,Chennai,0,3
+2020,Punjab Kings,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,bat,Chennai,0,6
+2021,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,Chennai Super Kings,bat,Mumbai,0,7
+2018,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Hyderabad,72,0
+2016,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Chennai,0,6
+2015,Mumbai Indians,Punjab Kings,Punjab Kings,Punjab Kings,field,Delhi,0,9
+2021,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Mohali,0,7
+2017,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Chennai Super Kings,bat,Hyderabad,0,2
+2022,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,Punjab Kings,bat,Chennai,0,2
+2023,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Chennai,68,0
+2016,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Jaipur,49,0
+2020,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Hyderabad,73,0
+2019,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai,0,2
+2023,Punjab Kings,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Delhi,0,4
+2017,Punjab Kings,Chennai Super Kings,Chennai Super Kings,Punjab Kings,bat,Mumbai,0,4
+2018,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,Mumbai Indians,bat,Bangalore,0,5
+2017,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai,87,0
+2017,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata,97,0
+2018,Punjab Kings,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Chennai,0,5
+2018,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,bat,Delhi,0,6
+2019,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai,39,0
+2019,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Mohali,36,0
+2015,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,Sunrisers Hyderabad,bat,Hyderabad,0,4
+2016,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,Chennai,13,0
+2015,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Chennai,0,8
+2019,Punjab Kings,Delhi Capitals,Punjab Kings,Delhi Capitals,field,Delhi,83,0
+2019,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi,51,0
+2022,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Jaipur,0,3
+2021,Rajasthan Royals,Delhi Capitals,Delhi Capitals,Delhi Capitals,field,Mohali,0,6
+2015,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Hyderabad,41,0
+2023,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,Royal Challengers Bangalore,field,Hyderabad,0,5
+2016,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,Delhi Capitals,field,Chennai,0,9
+2016,Delhi Capitals,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Chennai,32,0
+2021,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Mohali,46,0
+2022,Mumbai Indians,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi,13,0
+2016,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Kolkata,77,0
+2020,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,bat,Hyderabad,0,7
+2023,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mohali,99,0
+2016,Punjab Kings,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Mohali,13,0
+2023,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai,0,2
+2019,Punjab Kings,Chennai Super Kings,Chennai Super Kings,Punjab Kings,field,Kolkata,0,4
+2018,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,bat,Chennai,0,6
+2018,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,field,Mohali,0,5
+2021,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,Mumbai,63,0
+2017,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi,0,4
+2021,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,Delhi Capitals,field,Mumbai,0,6
+2015,Chennai Super Kings,Punjab Kings,Chennai Super Kings,Punjab Kings,field,Kolkata,75,0
+2021,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,Royal Challengers Bangalore,bat,Mumbai,0,6
+2020,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Delhi,93,0
+2019,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Jaipur,0,7
+2016,Punjab Kings,Delhi Capitals,Delhi Capitals,Delhi Capitals,bat,Mumbai,0,4
+2022,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Punjab Kings,bat,Kolkata,0,8
+2020,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Chennai,0,9
+2019,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,Bangalore,20,0
+2022,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,Delhi,3,0
+2021,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mumbai,0,1
+2016,Rajasthan Royals,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Delhi,98,0
+2023,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi,0,5
+2016,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Jaipur,40,0
+2020,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Delhi,20,0
+2018,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,bat,Mumbai,0,8
+2015,Delhi Capitals,Punjab Kings,Punjab Kings,Delhi Capitals,bat,Kolkata,0,7
+2023,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Mohali,0,9
+2018,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Delhi,0,3
+2016,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,Delhi Capitals,field,Mohali,0,5
+2018,Delhi Capitals,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Mumbai,63,0
+2021,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Bangalore,69,0
+2023,Delhi Capitals,Punjab Kings,Punjab Kings,Punjab Kings,field,Delhi,0,9
+2018,Rajasthan Royals,Delhi Capitals,Delhi Capitals,Rajasthan Royals,field,Mumbai,0,5
+2022,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,Mumbai Indians,bat,Chennai,0,1
+2019,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,Delhi Capitals,field,Mohali,0,6
+2015,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Bangalore,40,0
+2022,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Bangalore,4,0
+2023,Chennai Super Kings,Punjab Kings,Punjab Kings,Punjab Kings,field,Kolkata,0,1
+2021,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Jaipur,59,0
+2016,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Bangalore,84,0
+2015,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Kolkata,84,0
+2021,Chennai Super Kings,Punjab Kings,Punjab Kings,Chennai Super Kings,field,Hyderabad,0,8
+2020,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Hyderabad,75,0
+2019,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Delhi,0,6
+2023,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai,85,0
+2019,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Kolkata,35,0
+2015,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Kolkata,93,0
+2020,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,field,Kolkata,0,4
+2020,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Jaipur,38,0
+2020,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Chennai,65,0
+2023,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,field,Mumbai,0,6
+2015,Delhi Capitals,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Mohali,62,0
+2020,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Chennai Super Kings,bat,Jaipur,0,7
+2023,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata,0,3
+2022,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata,69,0
+2022,Chennai Super Kings,Punjab Kings,Chennai Super Kings,Punjab Kings,field,Chennai,68,0
+2015,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata,0,3
+2023,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Chennai,51,0
+2020,Delhi Capitals,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Bangalore,16,0
+2022,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Delhi,85,0
+2015,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Delhi,73,0
+2019,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Jaipur,41,0
+2021,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,Kolkata Knight Riders,field,Chennai,0,8
+2019,Punjab Kings,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai,92,0
+2017,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,Delhi Capitals,field,Mohali,0,4
+2022,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Bangalore,67,0
+2018,Mumbai Indians,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Delhi,15,0
+2019,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,Royal Challengers Bangalore,field,Hyderabad,0,4
+2016,Chennai Super Kings,Punjab Kings,Punjab Kings,Punjab Kings,bat,Mohali,0,6
+2018,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,Royal Challengers Bangalore,field,Bangalore,0,3
+2016,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Bangalore,68,0
+2017,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Mumbai,99,0
+2016,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,Mumbai,36,0
+2020,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Delhi,11,0
+2021,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Bangalore,0,4
+2020,Delhi Capitals,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Bangalore,0,9
+2017,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,Rajasthan Royals,field,Jaipur,0,4
+2021,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Bangalore,63,0
+2020,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mohali,22,0
+2020,Rajasthan Royals,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Mohali,0,3
+2022,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,Rajasthan Royals,bat,Hyderabad,0,7
+2017,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Kolkata,73,0
+2015,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Hyderabad,0,3
+2022,Punjab Kings,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Mohali,66,0
+2022,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mohali,0,2
+2021,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mumbai,30,0
+2019,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,Chennai Super Kings,field,Jaipur,0,4
+2022,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Jaipur,0,6
+2018,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Jaipur,0,9
+2015,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Jaipur,0,8
+2016,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,Mumbai,19,0
+2023,Punjab Kings,Mumbai Indians,Punjab Kings,Punjab Kings,field,Hyderabad,56,0
+2017,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai,47,0
+2021,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,Sunrisers Hyderabad,field,Jaipur,0,9
+2023,Punjab Kings,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Jaipur,28,0
+2023,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Delhi,13,0
+2018,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,bat,Delhi,0,7
+2016,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Punjab Kings,field,Hyderabad,0,6
+2015,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,Delhi,44,0
+2019,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Bangalore,25,0
+2017,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Chennai,65,0
+2018,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Hyderabad,34,0
+2019,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata,16,0
+2019,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mohali,45,0
+2020,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Kolkata,0,7
+2018,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Mumbai,0,7
+2023,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata,95,0
+2015,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Mumbai,5,0
+2018,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,Sunrisers Hyderabad,field,Chennai,0,5
+2019,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Hyderabad,6,0
+2022,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Jaipur,28,0
+2020,Punjab Kings,Chennai Super Kings,Chennai Super Kings,Punjab Kings,bat,Delhi,0,9
+2016,Mumbai Indians,Punjab Kings,Punjab Kings,Mumbai Indians,field,Delhi,0,2
+2015,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Mohali,94,0
+2015,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Delhi,74,0
+2018,Punjab Kings,Mumbai Indians,Mumbai Indians,Mumbai Indians,bat,Chennai,0,7
+2022,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Chennai,9,0
+2020,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Bangalore,84,0
+2018,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi,0,4
+2018,Rajasthan Royals,Punjab Kings,Punjab Kings,Punjab Kings,field,Kolkata,0,7
+2023,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Kolkata,0,5
+2022,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,Jaipur,71,0
+2022,Mumbai Indians,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Delhi,8,0
+2023,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Delhi,0,1
+2017,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai,0,9
+2015,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Delhi,60,0
+2020,Rajasthan Royals,Punjab Kings,Punjab Kings,Rajasthan Royals,bat,Bangalore,0,3
+2020,Delhi Capitals,Mumbai Indians,Mumbai Indians,Delhi Capitals,field,Delhi,0,7
+2016,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,Chennai Super Kings,field,Bangalore,0,6
+2018,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai,32,0
+2016,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Kolkata,25,0
+2019,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,Chennai Super Kings,field,Mohali,0,2
+2022,Delhi Capitals,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Mumbai,34,0
+2023,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Mohali,47,0
+2021,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai,0,1
+2017,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Bangalore,29,0
+2017,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Hyderabad,13,0
+2017,Delhi Capitals,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Chennai,22,0
+2017,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Mohali,97,0
+2015,Punjab Kings,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Mumbai,28,0
+2019,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,Delhi Capitals,bat,Hyderabad,0,7
+2018,Rajasthan Royals,Punjab Kings,Punjab Kings,Punjab Kings,bat,Chennai,0,9
+2023,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,bat,Hyderabad,0,9
+2019,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,bat,Chennai,0,2
+2023,Mumbai Indians,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Delhi,20,0
+2023,Chennai Super Kings,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Hyderabad,0,3
+2020,Punjab Kings,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Chennai,29,0
+2018,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Delhi,22,0
+2018,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,Mumbai,36,0
+2017,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Hyderabad,0,1
+2016,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Jaipur,4,0
+2023,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Delhi,40,0
+2021,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Bangalore,61,0
+2016,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,Delhi Capitals,field,Hyderabad,0,3
+2018,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Mohali,51,0
+2015,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi,0,9
+2016,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Mohali,36,0
+2016,Rajasthan Royals,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Mumbai,0,4
+2020,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai,1,0
+2020,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Delhi,47,0
+2018,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,Sunrisers Hyderabad,bat,Delhi,0,4
+2022,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Mohali,97,0
+2015,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,Chennai Super Kings,field,Chennai,0,7
+2015,Punjab Kings,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi,32,0
+2018,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Hyderabad,22,0
+2020,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Kolkata,0,3
+2018,Delhi Capitals,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Bangalore,15,0
+2022,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Mohali,47,0
+2015,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,Punjab Kings,field,Delhi,0,1
+2019,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Jaipur,58,0
+2015,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Jaipur,29,0
+2019,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Punjab Kings,field,Hyderabad,0,9
+2017,Punjab Kings,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi,15,0
+2017,Punjab Kings,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,bat,Mohali,0,6
+2020,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Delhi,79,0
+2018,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Mohali,59,0
+2021,Mumbai Indians,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Hyderabad,2,0
+2015,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Chennai,58,0
+2019,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Delhi,59,0
+2021,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mohali,90,0
+2018,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mohali,59,0
+2023,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mohali,0,1
+2016,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,Mumbai Indians,bat,Hyderabad,0,9
+2017,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Hyderabad,0,4
+2021,Rajasthan Royals,Mumbai Indians,Mumbai Indians,Mumbai Indians,bat,Delhi,0,4
+2015,Chennai Super Kings,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Chennai,48,0
+2020,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Mumbai,0,6
+2020,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Bangalore,91,0
+2017,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Hyderabad,75,0
+2019,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,Delhi Capitals,bat,Bangalore,0,5
+2019,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Chennai,61,0
+2023,Delhi Capitals,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Kolkata,50,0
+2018,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Chennai,27,0
+2021,Rajasthan Royals,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Mumbai,54,0
+2020,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,Delhi Capitals,field,Hyderabad,0,2
+2018,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,Kolkata Knight Riders,field,Mohali,0,2
+2019,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,Punjab Kings,field,Hyderabad,0,4
+2022,Punjab Kings,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Mohali,0,8
+2019,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai,8,0
+2019,Chennai Super Kings,Delhi Capitals,Delhi Capitals,Chennai Super Kings,field,Chennai,0,3
+2016,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mohali,0,4
+2019,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Delhi,94,0
+2022,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Hyderabad,0,4
+2016,Delhi Capitals,Mumbai Indians,Mumbai Indians,Mumbai Indians,field,Delhi,0,6
+2022,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Jaipur,57,0
+2021,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mohali,0,1
+2021,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Mumbai,63,0
+2020,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai,96,0
+2022,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Hyderabad,95,0
+2020,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Delhi,94,0
+2017,Mumbai Indians,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mohali,62,0
+2023,Mumbai Indians,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Jaipur,69,0
+2018,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Jaipur,0,2
+2015,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Chennai,72,0
+2016,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata,89,0
+2021,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,Delhi Capitals,field,Hyderabad,0,2
+2019,Chennai Super Kings,Punjab Kings,Punjab Kings,Punjab Kings,field,Delhi,0,7
+2018,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Chennai,80,0
+2023,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Hyderabad,12,0
+2015,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Chennai,93,0
+2019,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,field,Mumbai,0,1
+2017,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,field,Bangalore,0,1
+2020,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,Chennai,49,0
+2018,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,Rajasthan Royals,field,Bangalore,0,3
+2022,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,Delhi Capitals,field,Mohali,0,8
+2016,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,bat,Jaipur,0,9
+2016,Kolkata Knight Riders,Punjab Kings,Punjab Kings,Punjab Kings,field,Bangalore,0,8
+2019,Delhi Capitals,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,Jaipur,34,0
+2021,Mumbai Indians,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Mumbai,66,0
+2017,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,Royal Challengers Bangalore,field,Hyderabad,0,4
+2023,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata,0,2
+2019,Mumbai Indians,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Jaipur,75,0
+2019,Punjab Kings,Mumbai Indians,Mumbai Indians,Punjab Kings,bat,Bangalore,0,2
+2015,Mumbai Indians,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mohali,61,0
+2020,Delhi Capitals,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Jaipur,31,0
+2018,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Chennai,21,0
+2015,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Delhi,17,0
+2020,Rajasthan Royals,Punjab Kings,Punjab Kings,Rajasthan Royals,field,Delhi,0,1
+2019,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Jaipur,5,0
+2018,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,bat,Mohali,0,7
+2017,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai,0,8
+2022,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Chennai,0,5
+2018,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,Delhi Capitals,field,Bangalore,0,6
+2022,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,Kolkata Knight Riders,field,Bangalore,0,7
+2023,Mumbai Indians,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Kolkata,98,0
+2021,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,field,Mohali,0,2
+2022,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,Rajasthan Royals,field,Chennai,0,1
+2018,Punjab Kings,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Hyderabad,0,1
+2018,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Hyderabad,97,0
+2016,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata,87,0
+2023,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Jaipur,41,0
+2023,Punjab Kings,Mumbai Indians,Punjab Kings,Punjab Kings,field,Delhi,7,0
+2021,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,Delhi Capitals,bat,Mumbai,0,3
+2016,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,Sunrisers Hyderabad,bat,Mohali,0,4
+2021,Punjab Kings,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Jaipur,46,0
+2022,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Mohali,69,0
+2018,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Delhi,0,4
+2019,Punjab Kings,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Jaipur,29,0
+2018,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,Punjab Kings,field,Bangalore,0,7
+2016,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,Mumbai Indians,bat,Jaipur,0,3
+2017,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,Chennai Super Kings,field,Kolkata,0,7
+2019,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,Royal Challengers Bangalore,bat,Jaipur,0,4
+2017,Punjab Kings,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Chennai,59,0
+2018,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Delhi,0,8
+2015,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,Mumbai Indians,bat,Mumbai,0,1
+2019,Mumbai Indians,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Bangalore,67,0
+2017,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,Rajasthan Royals,field,Kolkata,0,9
+2022,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,Kolkata Knight Riders,field,Kolkata,0,2
+2023,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,Royal Challengers Bangalore,field,Mumbai,0,2
+2018,Punjab Kings,Delhi Capitals,Delhi Capitals,Punjab Kings,field,Chennai,0,5
+2018,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,Mumbai Indians,bat,Mohali,0,6
+2022,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,Royal Challengers Bangalore,field,Mumbai,0,1
+2018,Rajasthan Royals,Punjab Kings,Punjab Kings,Rajasthan Royals,field,Delhi,0,8
+2017,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Hyderabad,32,0
